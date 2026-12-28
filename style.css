@@ -1,0 +1,48 @@
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#070a10;color:#eef2f7;font:16px 'Barlow Semi Condensed',system-ui,sans-serif;font-variant-numeric:tabular-nums}
+canvas{position:fixed;inset:0;display:block}
+#vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse,transparent 45%,#000 120%);opacity:.5}
+#score,#dash,nav,#garage,#help,#error{position:fixed;z-index:2}
+#score{left:24px;top:18px;text-shadow:0 1px 8px #000}
+#score b{font-size:44px;display:block;line-height:1}
+#combo{font-size:24px;color:#ffb347}
+#timer{display:block;height:3px;width:0;background:#ffb347}
+#feed{margin-top:8px;min-height:24px;font-weight:600}
+#dash{right:28px;bottom:22px;width:240px;text-align:right;text-shadow:0 1px 8px #000}
+#dash b{font-size:84px;line-height:1}
+#dash em{display:block;font-size:30px;font-style:normal;color:#ffb347}
+#rpm{height:8px;background:#ffffff22}
+#rpm i{display:block;height:100%;width:0;background:#eef2f7}
+nav{right:20px;top:18px;display:flex;gap:8px}
+button{font:inherit;color:inherit;background:#101725aa;border:1px solid #ffffff30;border-radius:4px;padding:6px 12px;cursor:pointer}
+button:hover,button:focus-visible{border-color:#ffb347}
+#garage{right:20px;top:64px;width:290px;max-height:calc(100% - 210px);overflow:auto;scrollbar-width:none;padding:16px;background:#101725c4;backdrop-filter:blur(14px);border:1px solid #ffffff22;border-radius:10px}
+#garage[hidden],#error[hidden]{display:none}
+#garage label{display:grid;grid-template-columns:1fr auto;margin-bottom:8px}
+#garage input,#garage select{grid-column:1/-1;width:100%;accent-color:#ffb347;background:#101725;color:inherit}
+#help{left:24px;bottom:18px;max-width:40ch;opacity:.65}
+#error{inset:30% 10% auto;padding:20px;background:#3a1218;border-radius:8px}
+@media(max-width:700px){#help{display:none}#dash b{font-size:56px}nav{top:auto;bottom:160px}}
+#cash{font-size:26px;font-weight:700;color:#5dffb0}
+#feed{font-size:24px;color:#7fe8ff}
+button:disabled{opacity:.45;cursor:default}
+#help{font-size:13px;max-width:52ch;bottom:10px}
+#touch{display:none}
+body.touch #touch{display:block}
+body.touch{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#wheel,#gasPedal,#brakePedal{position:fixed;z-index:3;touch-action:none;bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+#wheel{left:calc(14px + env(safe-area-inset-left,0px));width:min(38vmin,190px);aspect-ratio:1}
+#wheel svg{width:100%;height:100%;fill:none;stroke:#eef2f7;stroke-width:7;opacity:.75}
+#gasPedal,#brakePedal{right:calc(14px + env(safe-area-inset-right,0px));font-weight:700;border-radius:14px;border-width:2px}
+#gasPedal{width:min(21vmin,105px);height:min(36vmin,180px);background:#1d6b47bb}
+#brakePedal{right:calc(26px + min(21vmin,105px) + env(safe-area-inset-right,0px));width:min(17vmin,85px);height:min(22vmin,110px);background:#8a2430bb}
+body.touch #help{display:none}
+body.touch #dash{right:12px;top:52px;bottom:auto;width:150px}
+body.touch #dash b{font-size:44px}
+body.touch #dash em{font-size:20px}
+body.touch nav{top:8px;bottom:auto;right:8px}
+body.touch nav button{font-size:13px;padding:5px 8px}
+body.touch #score b{font-size:30px}
+body.touch #mission{display:none}
+body.touch #feed{font-size:17px}
+body.touch #garage{top:48px;max-height:calc(100% - 60px);z-index:4}

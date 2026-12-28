@@ -1,0 +1,12 @@
+Car models (from Sketchfab)
+BMW M4 CSL: RPMRender, Sketchfab Standard licence
+Nissan GT-R Nismo: DRIVER-FIRE, CC BY 4.0
+Porsche 911 GT3: Ddiaz Design, CC BY-NC-SA 4.0 (non-commercial only)
+Toyota Supra MK4: Black Snow, CC BY 4.0
+Lamborghini Revuelto: ALIEEEN, CC BY 4.0
+Mercedes CLS63: DR1KING100K, CC BY 4.0
+Cliff's Mercedes V8 Biturbo: Libau Media, CC BY 4.0
+BMW 1M: Meshava, Sketchfab Standard licence
+BMW i8: iSteven, CC BY-NC 4.0 (non-commercial only)
+Mercedes 190E: Betier Models, CC BY 4.0
+Old Truck: Renafox, CC BY-NC 4.0 (non-commercial only)

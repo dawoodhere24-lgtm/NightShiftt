@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Shift: highway run</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div id="vignette"></div>
+<div id="score"><b id="points">0</b><span id="combo">x1</span><i id="timer"></i><div id="feed"></div></div>
+<div id="dash"><b id="speed">0</b><span>km/h</span><em id="gear">1</em><div id="rpm"><i></i></div><small id="status"></small></div>
+<nav><button id="garageBtn">Garage (G)</button><button id="soundBtn">Sound on (N)</button><button id="pauseBtn">Pause (P)</button></nav>
+<aside id="garage" hidden></aside>
+<div id="help">W/S throttle and brake, A/D steer, Q/E shift, C camera, R reset. Gamepad works too.</div>
+<div id="error" hidden></div>
+<script>
+addEventListener('error', e => {
+  const box = document.getElementById('error');
+  box.hidden = false;
+  box.textContent = 'The game could not start: ' + (e.message || 'a file failed to load') + '. Run it from a local server with internet access.';
+}, true);
+</script>
+<script type="module" src="script.js"></script>
+</body>
+</html>
